@@ -20,20 +20,20 @@ the data analyst's role in other industries' needs.
 2. Do different
  
 # Hypothesis
-1. Frequency of occurrence might reflects
+**1. Frequency of occurrence might reflects**
 * High > basic skills (for entry level position, for senior level, they assume have it)
 * Low > hard skills > good paid
 
-2. There are some common skills needed despite which industry it is
+**2. There are some common skills needed despite which industry it is**
 > e.g. python, SQL, Excel  
 
-3.the required skills of different industry are influenced by the following factors
+**3.the required skills of different industry are influenced by the following factors**
 * data (company's P&S)
 Company's P&S determine what kind of data they need and will get.  
 > e.g. 3V volumn, variety, velocity
 * company size will influence 3V  
 
-4. Tradtional industry vs. Startup
+**4. Tradtional industry vs. Startup**
 * the startup are more likely to choose new
 
 
@@ -45,24 +45,24 @@ Company's P&S determine what kind of data they need and will get.
 
 # Methodology
 ## Working Flow
-1. Get the data from the selected website  
+**1. Get the data from the selected website** 
 * Define the columns you want to analyse (how many columns)
 * build the scaper
 
-2. Data cleaning  
+**2. Data cleaning**  
 * Extract skills from the job description
 * Or might extract the correct skills at the first stage, but it's hard
 > Clg : how you know it is skill ? especially the posts from companies are not in the same format/structure.
 
-3. Data storage
+**3. Data storage**
 * maybe only a table
 * or a database depends on the situation.
 
-4. Statistical analysis
+**4. Statistical analysis**
 * try to explore the dataset
 * try to answer some questions from hypothesis 
 
-5. Data visualization
+**5. Data visualization**
 * do i need to build a interactive inferface for the user
 * just generate a report
 > the format questions lists 
