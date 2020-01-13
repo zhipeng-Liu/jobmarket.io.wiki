@@ -2,9 +2,9 @@
 The project aims to analyse the current data analysis job market. When i tried to look for a job in the industry. I came up with the following questions.
 1. About the Industry.
 * what are the differences between industry(companies) when it comes to their tech stack
-> The required skills of a consultant company and a finance company.
+> e.g. The required skills of a consultant company and a finance company.
 * Horizontal and Vertical comparisions
-> same industry different companies. different industries.
+> e.g. same industry different companies. different industries.
 
 2. About the Skill
 * what kind of skills a graduate need to get his/her job ?
@@ -19,8 +19,9 @@ the data analyst's role in other industries' needs.
 * High > basic skills (for entry level position, for senior level, they assume have it)
 * Low > hard skills > good paid
 2. There are some common skills needed despite which industry it is
-> such as python, SQL, Excel
+> e.g. python, SQL, Excel
 * the required skills of different industry are influenced by the following factors
+ * df
 
  
 
