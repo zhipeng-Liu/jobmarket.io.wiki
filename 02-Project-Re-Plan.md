@@ -6,6 +6,7 @@ Today (20 Jan), when I participate the MS Reactor's workshop, I shared my idea w
 - Using Azure's Custom entity extraction with text analytics / Text Analytics API
 - Train the model to detect the Skills from a description. (Build my own  text corpus)
 - James also reminds me don't forget the business side of the project. (The time invest vs. the results)
+>  commercial acumen
 - Start from the small step.
 
 So based on the reason above, I decided to doing following works:  
