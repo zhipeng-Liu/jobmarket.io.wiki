@@ -25,7 +25,7 @@ the data analyst's role in other industries' needs.
 # Hypothesis
 **1. Frequency of occurrence might reflects**
 * High > basic skills (for entry level position, for senior level, they assume have it)
-* Low > hard skills > good paid
+* Low > hard skills > good remueration.
 
 **2. There are some common skills needed despite which industry it is**
 > e.g. python, SQL, Excel  
